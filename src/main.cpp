@@ -3,6 +3,6 @@
 using namespace std;
 
 int main() {
-    cout << "Hello Windows!" << endl;
+    cout << "Hello from Windows!" << endl;
     return 0;
 }
